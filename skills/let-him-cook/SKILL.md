@@ -9,20 +9,20 @@ This is the **one entry point**. Take the user's objective from request to verif
 
 ## 1. Spawn check
 
-- Confirm the project directory, repo, current branch, existing user changes, available tools and permissions. Use \`wrong-agent-andy\` only when environment uncertainty materially threatens work.
+- Confirm the project directory, repo, current branch, existing user changes, available tools and permissions. Use `wrong-agent-andy` only when environment uncertainty materially threatens work.
 - Identify user goal, constraints, definition of done, and whether the task is safe to execute.
-- Read \`references/playbooks.md\` for the routing matrix and checkpoints. If it is unavailable, continue from this skill without pretending to have read it.
+- Read `references/playbooks.md` for the routing matrix and checkpoints. If it is unavailable, continue from this skill without pretending to have read it.
 
 ## 2. Pick a playbook
 
-- New feature / complete implementation: \`mega-cook\`.
-- Parallel independent tasks: \`swarm-it\` only when the harness actually supports independent agents.
-- Ambiguous or expressive prompt: \`rage-translator\`, then execute the resulting brief.
-- Slowness: \`10x-it\`. Bugs: \`go-agane\`. UI reference: \`make-it-look-like-this\`.
-- Game design: \`find-the-fun\`; real gameplay testing: \`play-your-game\`; continuity: \`game-bible\`; video reference: \`watch-me-do-it\`; debugging controls: \`f5-debug-menu\`.
-- Alternatives: \`five-prototypes\`. Repeated feedback: \`never-again\`. Git handoff: \`do-the-git-thing\`.
+- New feature / complete implementation: `mega-cook`.
+- Parallel independent tasks: `swarm-it` only when the harness actually supports independent agents.
+- Ambiguous or expressive prompt: `rage-translator`, then execute the resulting brief.
+- Slowness: `10x-it`. Bugs: `go-agane`. UI reference: `make-it-look-like-this`.
+- Game design: `find-the-fun`; real gameplay testing: `play-your-game`; continuity: `game-bible`; video reference: `watch-me-do-it`; debugging controls: `f5-debug-menu`.
+- Alternatives: `five-prototypes`. Repeated feedback: `never-again`. Git handoff: `do-the-git-thing`.
 
-Read the companion \`SKILL.md\` if discoverable. If the harness cannot invoke other skills directly, perform the equivalent documented steps yourself. **Never claim a companion skill or subagent ran unless it actually did.**
+Read the companion `SKILL.md` if discoverable. If the harness cannot invoke other skills directly, perform the equivalent documented steps yourself. **Never claim a companion skill or subagent ran unless it actually did.**
 
 ## 3. Cook
 

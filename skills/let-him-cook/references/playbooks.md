@@ -26,9 +26,9 @@ Load only needed skills; this is not an instruction to run all skills. Prefer de
 
 ## Example invocation by harness
 
-- Claude Code (manual skill install): \`/let-him-cook build a game with a retry loop\`
-- Claude Code plugin install: \`/xqc-stack:let-him-cook build a game with a retry loop\`
-- Codex: \`$let-him-cook build a game with a retry loop\`
-- Cursor: choose \`/let-him-cook\` from skills when available or ask \`Use the let-him-cook skill ...\`
-- OpenCode: \`Use the let-him-cook skill to build a game with a retry loop\`
-- Gemini CLI: \`Use the let-him-cook skill to build a game with a retry loop\`
+- Claude Code (manual skill install): `/let-him-cook build a game with a retry loop`
+- Claude Code plugin install: `/xqc-stack:let-him-cook build a game with a retry loop`
+- Codex: `$let-him-cook build a game with a retry loop`
+- Cursor: choose `/let-him-cook` from skills when available or ask `Use the let-him-cook skill ...`
+- OpenCode: `Use the let-him-cook skill to build a game with a retry loop`
+- Gemini CLI: `Use the let-him-cook skill to build a game with a retry loop`
