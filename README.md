@@ -161,7 +161,15 @@ python3 -m http.server 8080 --directory docs
 - [Lauren Tan](https://x.com/sugarhigh) ([@poteto](https://github.com/poteto)) and [Thariq](https://x.com/trq212) ([@thariqs](https://github.com/thariqs)) for sharing genuinely useful AI prompting and game development techniques.
 - Built for fun by [@EnzoVezzaro](https://github.com/EnzoVezzaro) and contributors.
 
-Let him cook. 🔥
+## A message for xQc
+
+Yo xQc, if you're reading this, I had way too much fun watching your streams and building this thing. 😂
+
+If you ever want your own custom AI coding stack, hit me up at [@EnzoVezzaro](https://github.com/EnzoVezzaro). I'd be happy to send it your way.
+
+No strings attached. Just a developer, and fan, who had way too much fun, and wants to see how far we can take this madness.
+
+Let's cook 🔥
 
 ## License
 
