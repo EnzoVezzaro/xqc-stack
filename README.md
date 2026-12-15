@@ -1,4 +1,8 @@
-![xQc Stack — Let Him Cook (original generated banner)](docs/assets/xqc-generated-banner.jpg)
+<p align="center">
+  <img src="docs/assets/banner.png"
+       width="100%"
+       alt="xQc Stack — Let Him Cook">
+</p>
 
 # xQc Stack — LET HIM COOK 🔥
 
