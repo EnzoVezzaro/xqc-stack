@@ -24,7 +24,7 @@ cd xqc-stack
 | **Claude Code** | `python3 scripts/install.py --harness claude` | `~/.claude/skills/` | `/let-him-cook your task` |
 | **Codex** | `python3 scripts/install.py --harness codex` | `~/.agents/skills/` | `$let-him-cook your task` |
 | **Cursor** | `python3 scripts/install.py --harness cursor` | `~/.cursor/skills/` | select `/let-him-cook` or name the skill |
-| **OpenCode** | `python3 scripts/install.py --harness opencode` | `~/.config/opencode/skills/` | `Use the let-him-cook skill to your task` or name the skill |
+| **OpenCode** | `python3 scripts/install.py --harness opencode` | `~/.config/opencode/skills/` | say `Use the let-him-cook skill to build...` |
 | **Gemini CLI** | `python3 scripts/install.py --harness gemini` | `~/.gemini/skills/` | ask to use `let-him-cook` |
 | **All above** | `python3 scripts/install.py --harness all` | each native user directory | see each harness |
 
@@ -63,7 +63,7 @@ Invoke **[`let-him-cook`](skills/let-him-cook/SKILL.md)** for most substantial e
 /xqc-stack:let-him-cook fix my game and run the tests                     # Claude plugin
 $let-him-cook measure and fix rendering lag                               # Codex
 /let-him-cook reproduce the bug, then fix it                              # Cursor skills
-Use the let-him-cook skill to implement this level selector                               # OpenCode
+Use the let-him-cook skill to implement this level selector             # OpenCode
 ```
 
 For individual tasks invoke `mega-cook`, `swarm-it`, `rage-translator`, `play-your-game` and other skill IDs directly using the syntax for your harness. Skills are **instructions**, not special executable shell commands; actual actions depend on tools and permissions.
