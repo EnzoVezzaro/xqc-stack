@@ -156,9 +156,9 @@ python3 -m http.server 8080 --directory docs
 
 ## Credits
 
-- [Matthew Berman](https://www.youtube.com/@matthew_berman) for the breakdown that kicked this off.
+- [Matthew Berman](https://www.youtube.com/@matthew_berman) for the breakdown that kicked this off. @mberman84
 - [xQc](https://www.twitch.tv/xqc) / xQc Gaming for the chaotic source material.
-- [Lauren Tan](https://x.com/sugarhigh) and [Thariq](https://x.com/trq212) for the prompting/game-dev lesson referenced in the clip index.
+- [Lauren Tan](https://x.com/sugarhigh) @poteto and [Thariq](https://x.com/trq212) @thariqs for the prompting/game-dev lesson referenced in the clip index.
 - Built by [@EnzoVezzaro](https://github.com/EnzoVezzaro) and contributors.
 
 ## License
