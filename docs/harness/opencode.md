@@ -26,9 +26,9 @@ Writes \`<project>/.opencode/skills/<name>/SKILL.md\`.
 In your OpenCode conversation, mention a specific skill with \`@\`:
 
 \`\`\`text
-@let-him-cook implement a pause menu and verify keyboard navigation
-@rage-translator convert this messy task into a concrete spec
-@swarm-it split frontend and backend only if real workers are available
+Use the let-him-cook skill to implement a pause menu and verify keyboard navigation
+Use the rage-translator skill to convert this messy task into a concrete spec
+Use the swarm-it skill to split frontend and backend only if real workers are available
 \`\`\`
 
 You can also ask naturally; OpenCode advertises permitted skills and the model loads them with its \`skill\` tool when relevant.
