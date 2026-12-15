@@ -6,13 +6,13 @@
 
 chat, i made the agents cook.
 
-xQc tried to AI-code games, invented his own vocabulary, spawned too many agents, and at one point physically demonstrated a move so the model would get it. Somehow, inside all that chaos, there were real workflows.
+xQc tried to make games with AI, made up his own commands, spawned too many agents, and at one point acted out a move on camera so the model would understand it. The stream was chaos, but a few of the habits were useful.
 
-So this repo turns those moments into installable Agent Skills. Funny names. Actual instructions. Receipts where we have them.
+This repo turns those moments into Agent Skills you can install. The names are jokes. The instructions are real. Every skill links back to the source clip or chapter.
 
 [![Validate Skills](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml/badge.svg)](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml) · [Landing page](https://enzovezzaro.github.io/xqc-stack/) · [Research index](research/) · [Skills](skills/)
 
-> **Unofficial fan project.** Not affiliated with or endorsed by xQc, Anthropic, OpenAI, Google, or anyone else who owns the platforms/models mentioned here. We borrowed the energy, not the copyright.
+> **Unofficial fan project.** Not affiliated with or endorsed by xQc, Anthropic, OpenAI, Google, or anyone else named here.
 
 ## The video that started this
 
@@ -54,7 +54,7 @@ If it asks, name the harness: `-a opencode`, `-a cursor`, `-a claude-code`, `-a 
 
 ## How to invoke let-him-cook
 
-`let-him-cook` is the front door. It picks the right smaller skill(s), does the work, and reports what actually happened.
+`let-him-cook` is the entry point. It picks the relevant skill, does the work, and reports what happened.
 
 ```text
 /xqc-stack:let-him-cook build a playable platformer and verify the restart flow   # Claude Code plugin
@@ -65,7 +65,7 @@ Use the let-him-cook skill to turn this rant into a spec and implement it       
 
 ## Skills (video order, then extras)
 
-The Berman breakdown is the main sequence. Timestamps below are chapter/index anchors, not fake "we watched every frame" claims. See [research/coverage.md](research/coverage.md).
+The Berman breakdown sets the main order. Timestamps are chapter/index anchors unless marked otherwise. See [research/coverage.md](research/coverage.md).
 
 | # | Skill | What it does | Command | Video | Original stream |
 |---:|---|---|---|---|---|
@@ -103,7 +103,7 @@ The Berman breakdown is the main sequence. Timestamps below are chapter/index an
 | 32 | [`go-agane`](skills/go-agane/SKILL.md) | When it fails, do not just retry the same thing harder | `/go-agane` | - | [04:26:05](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=15965s) |
 | 33 | [`swarm-it`](skills/swarm-it/SKILL.md) | Parallelize safely (backward-compat alias for swarm) | `/swarm-it` | [02:11](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s) | - |
 
-`swarm-it` is kept as a backward-compat alias for `swarm`. Yes, there are now more skills than before. No, you still do not need 128 agents.
+`swarm-it` stays as a backward-compat alias for `swarm`. You don't need 128 agents.
 
 ## Individual skill examples
 
@@ -129,15 +129,15 @@ The Berman breakdown is the main sequence. Timestamps below are chapter/index an
 
 ## How it works
 
-Each skill is a folder: `skills/<name>/SKILL.md` + `agents/openai.yaml` metadata. The markdown tells the agent when to use it, what to do, what to verify, and when to admit it can't. No magic binary. No hidden prompt injection. Just files your agent can read.
+Each skill is a folder: `skills/<name>/SKILL.md` plus `agents/openai.yaml` metadata. The markdown tells the agent when to use the skill, what to do, what to check, and when to say it couldn't do something.
 
-## Safety / honesty rules baked in
+## Rules in the skills
 
-- No fake "I played the game" if there was no browser/runtime tool.
-- No fake "10x faster" without before/after numbers.
-- No swarm cosplay when there is only one task.
-- No destructive git moves without permission.
-- Timestamps are labeled by verification level (`chapter-verified`, `secondary-source`, etc.).
+- Don't claim "I played the game" without a browser/runtime tool.
+- Don't claim "10x faster" without before/after numbers.
+- Don't spin up a swarm for one task.
+- Don't run destructive git commands without permission.
+- Label timestamps by verification level (`chapter-verified`, `secondary-source`, etc.).
 
 ## Research / provenance
 
