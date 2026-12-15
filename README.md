@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/assets/xqc-generated-banner.jpg" width="100%" alt="xQc Stack — Let Him Cook" />
+  <img src="./docs/assets/a_dynamic_saturated_neon_gaming_streamer_thumbnai.png" width="100%" alt="xQc Stack — Let Him Cook" />
 </p>
 
 # xQc Stack — LET HIM COOK 🔥
