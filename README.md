@@ -2,25 +2,75 @@
 
 # xQc Stack — LET HIM COOK 🔥
 
-> Chaotic prompts. Serious engineering. **15 actual open-source agent skills.**
+> Chaotic prompts. Serious engineering. **16 real open-source agent skills and one main command.**
 
 [![Validate Skills](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml/badge.svg)](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml) · [Landing page](https://enzovezzaro.github.io/xqc-stack/) · [Skills](skills/) · [Contribute](CONTRIBUTING.md)
 
 **Unofficial fan project.** Inspired by public discussions of xQc experimenting with AI coding workflows, not a verbatim transcription or endorsement. The instructions are original, tool-aware and designed to produce auditable outcomes, not just memes.
 
-## Quick start
+## Install in 30 seconds
+
+**Pick your coding agent, install the skills, and tell it to cook.** Clone once:
 
 ```bash
 git clone https://github.com/EnzoVezzaro/xqc-stack.git
 cd xqc-stack
-python3 scripts/validate.py
-python3 scripts/install.py --harness all --dry-run
-python3 scripts/install.py --harness all
 ```
 
-Use `--harness claude`, `--harness codex`, `--harness opencode` or `--project /path/to/your/project`. Install one with `--skill mega-cook`. Existing skill directories are skipped unless `--force` is provided. The installer does **not** modify your shell configuration or execute downloaded code. Target locations are conventions and may vary by harness version.
+### Install to your user account
+
+| Harness | Install command | Where it goes | Invoke |
+|---|---|---|---|
+| **Claude Code** | `python3 scripts/install.py --harness claude` | `~/.claude/skills/` | `/let-him-cook your task` |
+| **Codex** | `python3 scripts/install.py --harness codex` | `~/.agents/skills/` | `$let-him-cook your task` |
+| **Cursor** | `python3 scripts/install.py --harness cursor` | `~/.cursor/skills/` | select `/let-him-cook` or name the skill |
+| **OpenCode** | `python3 scripts/install.py --harness opencode` | `~/.config/opencode/skills/` | `@let-him-cook your task` or name the skill |
+| **Gemini CLI** | `python3 scripts/install.py --harness gemini` | `~/.gemini/skills/` | ask to use `let-him-cook` |
+| **All above** | `python3 scripts/install.py --harness all` | each native user directory | see each harness |
+
+**Verify** with `python3 scripts/install.py --harness codex --verify` (substitute your chosen harness), then start or reload your coding agent.
+
+### Install for just one project
+
+```bash
+python3 scripts/install.py --harness claude --project /absolute/path/to/your/project
+python3 scripts/install.py --harness claude --project /absolute/path/to/your/project --verify
+```
+
+Change `claude` to `codex`, `cursor`, `opencode` or `gemini`. Project-local installs write to the corresponding hidden skill directory in that project. **Dry-run first** with `--dry-run`; existing skill folders are preserved by default, and `--force` replaces only explicitly selected matching skill folders.
+
+### Claude Code plugin installation
+
+A plugin is available as an alternative to manual skills:
+
+```text
+/plugin marketplace add EnzoVezzaro/xqc-stack
+/plugin install xqc-stack@xqc-stack
+```
+
+Then invoke `/xqc-stack:let-him-cook ...`. Plugins use a namespace; manual skill installs do not. The repository also includes a Cursor plugin manifest; Cursor marketplace discovery requires listing the plugin and is **not** equivalent to the manual install command.
+
+### All installation and usage guides
+
+[Claude Code](docs/harness/claude-code.md) · [Codex](docs/harness/codex.md) · [Cursor](docs/harness/cursor.md) · [OpenCode](docs/harness/opencode.md) · [Gemini CLI](docs/harness/gemini-cli.md) · [Other agents](docs/harness/generic.md) · [First cook tutorial](docs/quickstart.md)
+
+## Use: one skill to rule the kitchen
+
+Invoke **[`let-him-cook`](skills/let-him-cook/SKILL.md)** for most substantial engineering tasks. It reads your objective, routes to relevant companion skills, builds, checks and reports what actually happened.
+
+```text
+/let-him-cook build a playable platformer and verify the restart flow      # Claude manual
+/xqc-stack:let-him-cook fix my game and run the tests                     # Claude plugin
+$let-him-cook measure and fix rendering lag                               # Codex
+/let-him-cook reproduce the bug, then fix it                              # Cursor skills
+@let-him-cook implement this level selector                               # OpenCode
+```
+
+For individual tasks invoke `mega-cook`, `swarm-it`, `rage-translator`, `play-your-game` and other skill IDs directly using the syntax for your harness. Skills are **instructions**, not special executable shell commands; actual actions depend on tools and permissions.
 
 ## Skills
+
+- **[let-him-cook](skills/let-him-cook/SKILL.md)** — Main entry point. Routes to relevant skills, performs work, verifies it and reports evidence.
 
 - **[mega-cook](skills/mega-cook/SKILL.md)** — Iterative implementation loop. Use when a user asks an agent to build a feature end-to-end and keep improving until acceptance tests pass.
 - **[swarm-it](skills/swarm-it/SKILL.md)** — Parallel implementation without chaos. Use when a task contains independent workstreams that can be delegated to multiple coding agents.
