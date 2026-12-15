@@ -1,0 +1,4 @@
+interface:
+  display_name: "Let Him Cook"
+  short_description: "One command to route, build, verify and ship with xQc Stack"
+  brand_color: "#C0FF29"

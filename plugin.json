@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xqc-stack",
+  "version": "1.1.0",
+  "description": "Unofficial, open-source xQc-inspired toolkit of portable engineering agent skills. Let him cook.",
+  "author": {
+    "name": "Enzo Vezzaro"
+  },
+  "homepage": "https://github.com/EnzoVezzaro/xqc-stack",
+  "repository": "https://github.com/EnzoVezzaro/xqc-stack",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "coding",
+    "games",
+    "claude-code",
+    "codex",
+    "cursor",
+    "opencode",
+    "vibe-coding"
+  ]
+}

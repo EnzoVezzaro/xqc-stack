@@ -1,0 +1,20 @@
+{
+  "name": "xqc-stack",
+  "displayName": "xQc Stack — Let Him Cook",
+  "version": "1.1.0",
+  "description": "Chaotic prompts. Serious engineering. Portable coding agent skills with a single entry point.",
+  "author": {
+    "name": "Enzo Vezzaro"
+  },
+  "homepage": "https://github.com/EnzoVezzaro/xqc-stack",
+  "repository": "https://github.com/EnzoVezzaro/xqc-stack",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "coding",
+    "game-dev",
+    "vibe-coding"
+  ],
+  "category": "developer-tools",
+  "skills": "./skills/"
+}
