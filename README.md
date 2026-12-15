@@ -1,107 +1,166 @@
 <p align="center">
-  <img src="./docs/assets/a_dynamic_saturated_neon_gaming_streamer_thumbnai.png" width="100%" alt="xQc Stack — Let Him Cook" />
+  <img src="./docs/assets/banner.png" width="100%" alt="xQc Stack — Let Him Cook" />
 </p>
 
-# xQc Stack — LET HIM COOK 🔥
+# xQc Stack
 
-> Chaotic prompts. Serious engineering. **16 real open-source agent skills and one main command.**
+chat, i made the agents cook.
 
-[![Validate Skills](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml/badge.svg)](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml) · [Landing page](https://enzovezzaro.github.io/xqc-stack/) · [Skills](skills/) · [Contribute](CONTRIBUTING.md)
+xQc tried to AI-code games, invented his own vocabulary, spawned too many agents, and at one point physically demonstrated a move so the model would get it. Somehow, inside all that chaos, there were real workflows.
 
-**Unofficial fan project.** Inspired by public discussions of xQc experimenting with AI coding workflows, not a verbatim transcription or endorsement. The instructions are original, tool-aware and designed to produce auditable outcomes, not just memes.
+So this repo turns those moments into installable Agent Skills. Funny names. Actual instructions. Receipts where we have them.
 
-## Install in 30 seconds
+[![Validate Skills](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml/badge.svg)](https://github.com/EnzoVezzaro/xqc-stack/actions/workflows/checks.yml) · [Landing page](https://enzovezzaro.github.io/xqc-stack/) · [Research index](research/) · [Skills](skills/)
 
-**Pick your coding agent, install the skills, and tell it to cook.** Clone once:
+> **Unofficial fan project.** Not affiliated with or endorsed by xQc, Anthropic, OpenAI, Google, or anyone else who owns the platforms/models mentioned here. We borrowed the energy, not the copyright.
 
-```bash
-git clone https://github.com/EnzoVezzaro/xqc-stack.git
-cd xqc-stack
-```
+## The video that started this
 
-### Install to your user account
+| Source | Link | What it is |
+|---|---|---|
+| [![Matthew Berman](https://i.ytimg.com/vi/I_DQY3v5Hfo/hqdefault.jpg)](https://www.youtube.com/watch?v=I_DQY3v5Hfo) | [What xQc Gets Right About AI](https://www.youtube.com/watch?v=I_DQY3v5Hfo) | The Matthew Berman breakdown that sparked this repo. Primary timeline source. |
+| [![xQc 8hr](https://i.ytimg.com/vi/9Ua34HrWjXc/hqdefault.jpg)](https://www.youtube.com/watch?v=9Ua34HrWjXc) | [xQc Vibe Coded 9 GAMES in Unreal Engine 5](https://www.youtube.com/watch?v=9Ua34HrWjXc) | The long official upload. Used for chapter anchors and context. |
+| [![Ridge Rush](https://i.ytimg.com/vi/vvG8t6-NLt0/hqdefault.jpg)](https://www.youtube.com/watch?v=vvG8t6-NLt0) | [xQc Tries to Make an AI Racing Game Fun](https://www.youtube.com/watch?v=vvG8t6-NLt0) | The "make it fun" segment. |
 
-| Harness | Install command | Where it goes | Invoke |
-|---|---|---|---|
-| **Claude Code** | `python3 scripts/install.py --harness claude` | `~/.claude/skills/` | `/let-him-cook your task` |
-| **Codex** | `python3 scripts/install.py --harness codex` | `~/.agents/skills/` | `$let-him-cook your task` |
-| **Cursor** | `python3 scripts/install.py --harness cursor` | `~/.cursor/skills/` | select `/let-him-cook` or name the skill |
-| **OpenCode** | `python3 scripts/install.py --harness opencode` | `~/.config/opencode/skills/` | say `Use the let-him-cook skill to build...` |
-| **Gemini CLI** | `python3 scripts/install.py --harness gemini` | `~/.gemini/skills/` | ask to use `let-him-cook` |
-| **All above** | `python3 scripts/install.py --harness all` | each native user directory | see each harness |
+Also used: [Lauren Tan + Thariq prompting lesson clip/index](https://x.com/alexmichael/status/2132289701050532012) (secondary timestamp source, credited in skill files).
 
-**Verify** with `python3 scripts/install.py --harness codex --verify` (substitute your chosen harness), then start or reload your coding agent.
+## Install
 
-### Install for just one project
+No clone needed. Pick your harness.
 
-```bash
-python3 scripts/install.py --harness claude --project /absolute/path/to/your/project
-python3 scripts/install.py --harness claude --project /absolute/path/to/your/project --verify
-```
-
-Change `claude` to `codex`, `cursor`, `opencode` or `gemini`. Project-local installs write to the corresponding hidden skill directory in that project. **Dry-run first** with `--dry-run`; existing skill folders are preserved by default, and `--force` replaces only explicitly selected matching skill folders.
-
-### Claude Code plugin installation
-
-A plugin is available as an alternative to manual skills:
-
+### Claude Code
 ```text
 /plugin marketplace add EnzoVezzaro/xqc-stack
 /plugin install xqc-stack@xqc-stack
 ```
+Plugin install namespacing: `/xqc-stack:let-him-cook ...`
 
-Then invoke `/xqc-stack:let-him-cook ...`. Plugins use a namespace; manual skill installs do not. The repository also includes a Cursor plugin manifest; Cursor marketplace discovery requires listing the plugin and is **not** equivalent to the manual install command.
-
-### All installation and usage guides
-
-[Claude Code](docs/harness/claude-code.md) · [Codex](docs/harness/codex.md) · [Cursor](docs/harness/cursor.md) · [OpenCode](docs/harness/opencode.md) · [Gemini CLI](docs/harness/gemini-cli.md) · [Other agents](docs/harness/generic.md) · [First cook tutorial](docs/quickstart.md)
-
-## Use: one skill to rule the kitchen
-
-Invoke **[`let-him-cook`](skills/let-him-cook/SKILL.md)** for most substantial engineering tasks. It reads your objective, routes to relevant companion skills, builds, checks and reports what actually happened.
-
-```text
-/let-him-cook build a playable platformer and verify the restart flow      # Claude manual
-/xqc-stack:let-him-cook fix my game and run the tests                     # Claude plugin
-$let-him-cook measure and fix rendering lag                               # Codex
-/let-him-cook reproduce the bug, then fix it                              # Cursor skills
-Use the let-him-cook skill to implement this level selector             # OpenCode
+### Codex
+```bash
+codex plugin marketplace add EnzoVezzaro/xqc-stack
+codex plugin add xqc-stack@xqc-stack
 ```
 
-For individual tasks invoke `mega-cook`, `swarm-it`, `rage-translator`, `play-your-game` and other skill IDs directly using the syntax for your harness. Skills are **instructions**, not special executable shell commands; actual actions depend on tools and permissions.
+### Gemini CLI
+```bash
+gemini extensions install https://github.com/EnzoVezzaro/xqc-stack
+```
 
-## Skills
+### OpenCode / Cursor / any Agent Skills harness
+```bash
+npx skills add EnzoVezzaro/xqc-stack -g
+```
+If it asks, name the harness: `-a opencode`, `-a cursor`, `-a claude-code`, `-a codex`.
 
-- **[let-him-cook](skills/let-him-cook/SKILL.md)** — Main entry point. Routes to relevant skills, performs work, verifies it and reports evidence.
+## How to invoke let-him-cook
 
-- **[mega-cook](skills/mega-cook/SKILL.md)** — Iterative implementation loop. Use when a user asks an agent to build a feature end-to-end and keep improving until acceptance tests pass.
-- **[swarm-it](skills/swarm-it/SKILL.md)** — Parallel implementation without chaos. Use when a task contains independent workstreams that can be delegated to multiple coding agents.
-- **[rage-translator](skills/rage-translator/SKILL.md)** — Turn chaotic requests into engineering plans. Use when a messy, emotional, slang-heavy or voice-transcribed prompt needs conversion into actionable specifications.
-- **[10x-it](skills/10x-it/SKILL.md)** — Measured optimization instead of vibes. Use when asked to make a game, website, tool or agent dramatically faster or better.
-- **[find-the-fun](skills/find-the-fun/SKILL.md)** — Rapid game mechanic discovery. Use when prototyping a game idea to discover whether its core loop is actually fun.
-- **[play-your-game](skills/play-your-game/SKILL.md)** — Real gameplay smoke testing. Use when a coding agent needs to launch and play a game to verify game mechanics.
-- **[game-bible](skills/game-bible/SKILL.md)** — Persistent game design memory. Use when maintaining continuity of game design, controls, levels and agent decisions across long sessions.
-- **[do-the-git-thing](skills/do-the-git-thing/SKILL.md)** — Safe Git workflow. Use when an agent needs to inspect, commit, branch or prepare a pull request in a repository.
-- **[go-agane](skills/go-agane/SKILL.md)** — Recover from failed attempts. Use when an implementation, tool call or build repeatedly fails and needs a different approach.
-- **[make-it-look-like-this](skills/make-it-look-like-this/SKILL.md)** — Visual-reference implementation. Use when translating a screenshot, design reference or visual inspiration into working frontend code.
-- **[watch-me-do-it](skills/watch-me-do-it/SKILL.md)** — Gameplay video into specification. Use when a user provides a gameplay clip or recording and asks an agent to replicate movements or interactions.
-- **[f5-debug-menu](skills/f5-debug-menu/SKILL.md)** — In-game live tuning overlay. Use when implementing a game developer overlay for live tuning and debugging.
-- **[never-again](skills/never-again/SKILL.md)** — Turn corrections into durable rules. Use after repeated user feedback or recurring bugs to capture stable guardrails for future agent sessions.
-- **[five-prototypes](skills/five-prototypes/SKILL.md)** — Compare multiple viable implementations. Use when the user asks for several quick prototypes before choosing an architecture or feature direction.
-- **[wrong-agent-andy](skills/wrong-agent-andy/SKILL.md)** — Environment and harness sanity check. Use when commands seem to target the wrong project, branch, machine, tool or coding agent.
+`let-him-cook` is the front door. It picks the right smaller skill(s), does the work, and reports what actually happened.
+
+```text
+/xqc-stack:let-him-cook build a playable platformer and verify the restart flow   # Claude Code plugin
+/let-him-cook make this car actually fun to drive                                  # Cursor / generic skill agent
+$let-him-cook profile this lag and prove the fix                                   # Codex
+Use the let-him-cook skill to turn this rant into a spec and implement it          # OpenCode / Gemini CLI
+```
+
+## Skills (video order, then extras)
+
+The Berman breakdown is the main sequence. Timestamps below are chapter/index anchors, not fake "we watched every frame" claims. See [research/coverage.md](research/coverage.md).
+
+| # | Skill | What it does | Command | Video | Original stream |
+|---:|---|---|---|---|---|
+| 1 | [`let-him-cook`](skills/let-him-cook/SKILL.md) | The entry point: pick the right xQc skill and make it real | `/let-him-cook` | [00:00](https://www.youtube.com/watch?v=I_DQY3v5Hfo) | - |
+| 2 | [`first-prompt`](skills/first-prompt/SKILL.md) | Turn one messy idea into a playable prototype | `/first-prompt` | [00:58](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=58s) | [29:33](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=1773s) |
+| 3 | [`swarm`](skills/swarm/SKILL.md) | Split work across parallel agents without chaos | `/swarm` | [02:11](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s) | [06:25:37](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=23137s) |
+| 4 | [`mega-cook`](skills/mega-cook/SKILL.md) | Push past the first draft until the thing actually works | `/mega-cook` | [02:11](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s) | - |
+| 5 | [`scratch-that`](skills/scratch-that/SKILL.md) | Handle mid-prompt corrections without losing the good work | `/scratch-that` | [03:37](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=217s) | - |
+| 6 | [`10x-it`](skills/10x-it/SKILL.md) | Make it measurably better, not vaguely better | `/10x-it` | [04:17](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=257s) | - |
+| 7 | [`play-your-game`](skills/play-your-game/SKILL.md) | Actually launch the game and play the damn thing | `/play-your-game` | [04:49](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=289s) | - |
+| 8 | [`wrong-agent-andy`](skills/wrong-agent-andy/SKILL.md) | Check you are yelling at the right agent/repo/branch | `/wrong-agent-andy` | [06:49](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=409s) | - |
+| 9 | [`teach-my-language`](skills/teach-my-language/SKILL.md) | Teach the agent your custom commands and vocabulary | `/teach-my-language` | [08:05](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=485s) | - |
+| 10 | [`token-andy`](skills/token-andy/SKILL.md) | Control swarm size and token burn | `/token-andy` | [09:09](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=549s) | - |
+| 11 | [`zerg-mode`](skills/zerg-mode/SKILL.md) | Bounded large-scale agent orchestration | `/zerg-mode` | [10:28](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=628s) | - |
+| 12 | [`find-the-fun`](skills/find-the-fun/SKILL.md) | Prototype the fun part before the pretty part | `/find-the-fun` | [11:06](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=666s) | - |
+| 13 | [`do-the-git-thing`](skills/do-the-git-thing/SKILL.md) | Checkpoint the work before chaos wins | `/do-the-git-thing` | [12:23](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=743s) | - |
+| 14 | [`rage-translator`](skills/rage-translator/SKILL.md) | Turn a feral rant into an executable spec | `/rage-translator` | [13:30](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=810s) | - |
+| 15 | [`watch-me-do-it`](skills/watch-me-do-it/SKILL.md) | Show the move; make the agent understand the move | `/watch-me-do-it` | [15:04](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=904s) | - |
+| 16 | [`irl-motion-capture`](skills/irl-motion-capture/SKILL.md) | Turn real-world movement into animation/game requirements | `/irl-motion-capture` | [15:04](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=904s) | [05:54:54](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=21294s) |
+| 17 | [`make-it-look-like-this`](skills/make-it-look-like-this/SKILL.md) | Point at a reference and turn it into implementation | `/make-it-look-like-this` | [00:30](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 18 | [`persistent-mode`](skills/persistent-mode/SKILL.md) | Keep iterating against the same target until it lands | `/persistent-mode` | [01:00](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 19 | [`style-andy`](skills/style-andy/SKILL.md) | Pick an achievable art/style direction and stick to it | `/style-andy` | [01:26](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 20 | [`gameplay-first`](skills/gameplay-first/SKILL.md) | Make it playable before making it pretty | `/gameplay-first` | [02:57](https://x.com/alexmichael/status/2132289701050532012) clip | [02:54:24](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=10464s) |
+| 21 | [`teach-me-the-words`](skills/teach-me-the-words/SKILL.md) | Learn the domain vocabulary before prompting deep | `/teach-me-the-words` | [03:29](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 22 | [`dont-swarm-everything`](skills/dont-swarm-everything/SKILL.md) | Know when not to parallelize | `/dont-swarm-everything` | [04:25](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 23 | [`raw-prompt`](skills/raw-prompt/SKILL.md) | Preserve the raw messy prompt, then structure it | `/raw-prompt` | [04:55](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 24 | [`f5-debug-menu`](skills/f5-debug-menu/SKILL.md) | Give yourself a tuning panel instead of guessing values | `/f5-debug-menu` | [05:51](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 25 | [`game-bible`](skills/game-bible/SKILL.md) | Keep the game's facts in one place so the agent stops hallucinating... | `/game-bible` | [07:08](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 26 | [`five-prototypes`](skills/five-prototypes/SKILL.md) | Make a few cheap versions before marrying one | `/five-prototypes` | [08:04](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 27 | [`never-again`](skills/never-again/SKILL.md) | Turn a repeated screwup into a rule | `/never-again` | [08:58](https://x.com/alexmichael/status/2132289701050532012) clip | - |
+| 28 | [`is-it-fun`](skills/is-it-fun/SKILL.md) | Playtest the thing and judge the actual experience | `/is-it-fun` | [09:44](https://x.com/alexmichael/status/2132289701050532012) clip | [07:57:32](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=28652s) |
+| 29 | [`pedal-to-prompt`](skills/pedal-to-prompt/SKILL.md) | Map hands-free inputs to safe prompt/command actions | `/pedal-to-prompt` | - | [00:00](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=0s) |
+| 30 | [`environment-check`](skills/environment-check/SKILL.md) | Make sure the engine, tools, and build actually work before cooking | `/environment-check` | - | [12:55](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=775s) |
+| 31 | [`narration-andy`](skills/narration-andy/SKILL.md) | Add or improve game narration and voice lines | `/narration-andy` | - | [08:10:34](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=29434s) |
+| 32 | [`go-agane`](skills/go-agane/SKILL.md) | When it fails, do not just retry the same thing harder | `/go-agane` | - | [04:26:05](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=15965s) |
+| 33 | [`swarm-it`](skills/swarm-it/SKILL.md) | Parallelize safely (backward-compat alias for swarm) | `/swarm-it` | [02:11](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s) | - |
+
+`swarm-it` is kept as a backward-compat alias for `swarm`. Yes, there are now more skills than before. No, you still do not need 128 agents.
+
+## Individual skill examples
+
+- **first-prompt**: `/first-prompt make a drifting game where the road is melting`
+- **scratch-that**: `/scratch-that drop the minimap, keep the physics`
+- **teach-my-language**: `/teach-my-language when I say "ship it" run tests, commit, and open a PR`
+- **zerg-mode**: `/zerg-mode split these 20 fixes across agents, max 8 at a time`
+- **rage-translator**: `/rage-translator BRO THIS MENU IS TRASH FIX IT NOW`
+- **watch-me-do-it**: `/watch-me-do-it use this clip to spec the shove animation`
+- **gameplay-first**: `/gameplay-first greybox this first, art later`
+- **is-it-fun**: `/is-it-fun play this and tell me if the drift feels good`
+
+## Supported harnesses
+
+| Harness | Install | Invoke |
+|---|---|---|
+| Claude Code (plugin) | `/plugin marketplace add ...` / `/plugin install ...` | `/xqc-stack:let-him-cook ...` |
+| Codex | `codex plugin ...` or `npx skills add ...` | `$let-him-cook ...` |
+| Cursor | `npx skills add EnzoVezzaro/xqc-stack -g -a cursor` | `/let-him-cook ...` |
+| OpenCode | `npx skills add EnzoVezzaro/xqc-stack -g -a opencode` | `Use the let-him-cook skill ...` |
+| Gemini CLI | `gemini extensions install ...` | `Use the let-him-cook skill ...` |
+| Any Agent Skills harness | `npx skills add EnzoVezzaro/xqc-stack -g` | ask for the skill by name |
 
 ## How it works
 
-Each `skills/<name>/SKILL.md` contains agent-readable YAML frontmatter and an executable *workflow instruction* (not arbitrary executable software). Agents can follow those steps using whatever tools their harness actually provides. If a tool is unavailable, the skill tells the agent to explain the limitation rather than fabricate results.
+Each skill is a folder: `skills/<name>/SKILL.md` + `agents/openai.yaml` metadata. The markdown tells the agent when to use it, what to do, what to verify, and when to admit it can't. No magic binary. No hidden prompt injection. Just files your agent can read.
 
-## Landing page
+## Safety / honesty rules baked in
 
-Static, zero-build site in [`docs/`](docs/). To preview, run `python3 -m http.server 8080 --directory docs` and open http://localhost:8080. For public hosting, enable GitHub Pages under **Settings → Pages → Deploy from a branch → main /docs**. This setting requires repository administration access; committing the site alone does not enable Pages.
+- No fake "I played the game" if there was no browser/runtime tool.
+- No fake "10x faster" without before/after numbers.
+- No swarm cosplay when there is only one task.
+- No destructive git moves without permission.
+- Timestamps are labeled by verification level (`chapter-verified`, `secondary-source`, etc.).
 
-## Evidence and attribution
+## Research / provenance
 
-The name and humor reference xQc's public persona. No claim is made that the original video proves every workflow in this collection; skill names and implementations are original creative extrapolations. Video shared as inspiration: https://www.youtube.com/watch?v=I_DQY3v5Hfo . Official platforms and logos belong to their respective owners.
+See [`research/`](research/):
+- [`sources.json`](research/sources.json) — machine-readable source records
+- [`timeline.json`](research/timeline.json) — Berman-sequence order
+- [`coverage.md`](research/coverage.md) — what was verified vs not
+
+## Dev
+
+```bash
+python3 scripts/validate.py
+python3 -m unittest discover -s tests -v
+python3 -m http.server 8080 --directory docs
+```
+
+## Credits
+
+- [Matthew Berman](https://www.youtube.com/@matthew_berman) for the breakdown that kicked this off.
+- [xQc](https://www.twitch.tv/xqc) / xQc Gaming for the chaotic source material.
+- [Lauren Tan](https://x.com/sugarhigh) and [Thariq](https://x.com/trq212) for the prompting/game-dev lesson referenced in the clip index.
+- Built by [@EnzoVezzaro](https://github.com/EnzoVezzaro) and contributors.
 
 ## License
 
-MIT © 2026 Enzo Vezzaro and contributors. Not affiliated with, sponsored by or endorsed by xQc, his representatives, OpenAI, Anthropic, or any other named company.
+MIT © 2026 Enzo Vezzaro and contributors. Not affiliated with or endorsed by xQc or any platform named above.

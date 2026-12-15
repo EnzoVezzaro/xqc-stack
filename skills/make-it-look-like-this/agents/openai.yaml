@@ -1,4 +1,2 @@
-interface:
-  display_name: "Visual-reference implementation"
-  short_description: "Use when translating a screenshot, design reference or visual inspiration into working frontend code."
-  brand_color: "#B9FF22"
+name: make-it-look-like-this
+description: "Use when the user provides a screenshot/image/reference and wants the UI or game look to match its vibe/layout. Trigger on \"make it look like this\", \"match this\", \"use this reference\"."

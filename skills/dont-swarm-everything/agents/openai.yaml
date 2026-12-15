@@ -1,0 +1,2 @@
+name: dont-swarm-everything
+description: "Use when someone wants to throw agents at a task that is small, coupled, or sequential. Trigger on \"dont swarm everything\", \"should we parallelize\", \"is this worth agents\"."

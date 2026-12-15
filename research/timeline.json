@@ -1,0 +1,137 @@
+[
+  {
+    "order": 1,
+    "skill": "first-prompt",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 58,
+    "timestamp": "00:58",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=58s"
+  },
+  {
+    "order": 2,
+    "skill": "swarm",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 131,
+    "timestamp": "02:11",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s"
+  },
+  {
+    "order": 3,
+    "skill": "mega-cook",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 131,
+    "timestamp": "02:11",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s"
+  },
+  {
+    "order": 4,
+    "skill": "scratch-that",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 217,
+    "timestamp": "03:37",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=217s"
+  },
+  {
+    "order": 5,
+    "skill": "10x-it",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 257,
+    "timestamp": "04:17",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=257s"
+  },
+  {
+    "order": 6,
+    "skill": "play-your-game",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 289,
+    "timestamp": "04:49",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=289s"
+  },
+  {
+    "order": 7,
+    "skill": "wrong-agent-andy",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 409,
+    "timestamp": "06:49",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=409s"
+  },
+  {
+    "order": 8,
+    "skill": "teach-my-language",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 485,
+    "timestamp": "08:05",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=485s"
+  },
+  {
+    "order": 9,
+    "skill": "token-andy",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 549,
+    "timestamp": "09:09",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=549s"
+  },
+  {
+    "order": 10,
+    "skill": "zerg-mode",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 628,
+    "timestamp": "10:28",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=628s"
+  },
+  {
+    "order": 11,
+    "skill": "find-the-fun",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 666,
+    "timestamp": "11:06",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=666s"
+  },
+  {
+    "order": 12,
+    "skill": "do-the-git-thing",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 743,
+    "timestamp": "12:23",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=743s"
+  },
+  {
+    "order": 13,
+    "skill": "rage-translator",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 810,
+    "timestamp": "13:30",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=810s"
+  },
+  {
+    "order": 14,
+    "skill": "watch-me-do-it",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 904,
+    "timestamp": "15:04",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=904s"
+  },
+  {
+    "order": 15,
+    "skill": "irl-motion-capture",
+    "source_id": "berman-breakdown",
+    "video_id": "I_DQY3v5Hfo",
+    "timestamp_seconds": 904,
+    "timestamp": "15:04",
+    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=904s"
+  }
+]

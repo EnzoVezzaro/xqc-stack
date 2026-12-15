@@ -1,21 +1,12 @@
 # Gemini CLI installation and usage
 
-Gemini CLI supports native Agent Skills and a `.agents/skills` compatibility path.
-
 ## Install
 
 ```bash
-git clone https://github.com/EnzoVezzaro/xqc-stack.git
-cd xqc-stack
-python3 scripts/install.py --harness gemini --scope user
-python3 scripts/install.py --harness gemini --scope user --verify
+gemini extensions install https://github.com/EnzoVezzaro/xqc-stack
 ```
 
-Global installation is `~/.gemini/skills/<name>/SKILL.md`; project installation:
-
-```bash
-python3 scripts/install.py --harness gemini --project /absolute/path/to/your/project
-```
+The extension bundles every skill in this repo. Update it with `gemini extensions update --all`.
 
 ## Use
 

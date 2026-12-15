@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xqc-stack",
-  "version": "1.1.0",
-  "description": "Unofficial, open-source xQc-inspired toolkit of portable engineering agent skills. Let him cook.",
+  "version": "2.0.0",
+  "description": "Source-driven xQc-inspired Agent Skills for coding agents. Funny names, real workflows, receipts attached.",
   "author": {
     "name": "Enzo Vezzaro"
   },

@@ -1,0 +1,2 @@
+name: zerg-mode
+description: "Use when a large backlog can be split into many small independent tasks and the user explicitly wants aggressive parallelism. Trigger on \"zerg mode\", \"max swarm\", \"spawn many agents\", \"go wide\"."

@@ -1,0 +1,2 @@
+name: token-andy
+description: "Use when agents are spawning too many workers, burning tokens, or running expensive parallel work without budget. Trigger on \"token andy\", \"too many agents\", \"cap the swarm\", \"this is burning tokens\"."

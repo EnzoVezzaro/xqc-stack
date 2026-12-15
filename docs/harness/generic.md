@@ -2,24 +2,13 @@
 
 The standard unit is `skills/<id>/SKILL.md` with `name` and `description` YAML frontmatter, optional references and scripts.
 
-## Portable installation
-
-Clone the repo and install to the shared convention:
+## Install
 
 ```bash
-git clone https://github.com/EnzoVezzaro/xqc-stack.git
-cd xqc-stack
-python3 scripts/install.py --harness agents --scope user
-python3 scripts/install.py --harness agents --scope user --verify
+npx skills add EnzoVezzaro/xqc-stack -g
 ```
 
-Or for one project:
-
-```bash
-python3 scripts/install.py --harness agents --project /absolute/path/to/your/project
-```
-
-This writes `~/.agents/skills` or `<project>/.agents/skills`. Your harness must actually support reading that location; otherwise, copy the skill folders to its documented discovery directory.
+This writes to `~/.agents/skills`, the shared convention. Drop `-g` to install into the current project's `.agents/skills` instead. Your harness must actually support reading that location; otherwise, point the CLI at it with `-a <agent>` or copy the skill folders to its documented discovery directory.
 
 ## Triggering
 
@@ -27,4 +16,4 @@ Say `Use the let-him-cook skill to <objective>` or invoke the skill by the synta
 
 ## Verification
 
-Run `python3 scripts/validate.py` at the checkout root and `python3 scripts/install.py --harness agents --scope user --verify` for the install. These verify local files, not the model's actual capability to run the workflow.
+Run `npx skills list -g` to see the installed skills. This verifies local files, not the model's actual capability to run the workflow.

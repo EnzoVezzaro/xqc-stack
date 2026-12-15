@@ -1,0 +1,2 @@
+name: environment-check
+description: "Use before starting a game/dev session to verify the engine, SDKs, build tools, and project open correctly. Trigger on \"environment check\", \"setup unreal\", \"can we build this\", \"why won't this open\"."

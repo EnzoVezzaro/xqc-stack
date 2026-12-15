@@ -1,0 +1,2 @@
+name: persistent-mode
+description: "Use when a task needs repeated attempts against a fixed definition of done. Trigger on \"keep going\", \"persistent mode\", \"don't stop until\", \"iterate until it matches\"."

@@ -1,41 +1,25 @@
 # First cook: a five-minute walkthrough
 
-1. **Choose one harness**: see [Claude Code](harness/claude-code.md), [Codex](harness/codex.md), [Cursor](harness/cursor.md), [OpenCode](harness/opencode.md), [Gemini CLI](harness/gemini-cli.md), or [generic](harness/generic.md).
-2. **Install and verify**: run the documented `python3 scripts/install.py --harness <name> --scope user` and then `--verify`.
-3. **Open your actual project** in the harness, not the xQc Stack source repo.
-4. **Invoke the primary skill**: "Use let-him-cook to add a restart button to my game, run tests, and tell me what you could verify."
-5. **Inspect evidence**: expect paths changed, commands run, observed behavior, untested areas, and next action. If your harness lacks playtesting or subagents, those limitations should be explicit.
+1. **Install for your harness**: run the one-line command in [Install](../README.md#install). No clone needed.
+2. **Open your actual project** in the harness, not the xQc Stack source repo.
+3. **Invoke the primary skill**: "Use let-him-cook to add a restart button to my game, run tests, and tell me what you could verify."
+4. **Inspect evidence**: expect paths changed, commands run, observed behavior, untested areas, and next action. If your harness lacks playtesting or subagents, those limitations should be explicit.
 
-## Common commands
+## Useful commands
 
 ```bash
-# All recognized harnesses, personal scope:
-python3 scripts/install.py --harness all --scope user
+# List what is installed for your account
+npx skills list -g
 
-# Preview without writing:
-python3 scripts/install.py --harness cursor --scope user --dry-run
+# Update installed skills
+npx skills update -g
 
-# Only the main skill:
-python3 scripts/install.py --harness codex --scope user --skill let-him-cook
+# Remove one skill
+npx skills remove -g let-him-cook
 
-# Several selected skills:
-python3 scripts/install.py --harness claude --scope user --skill mega-cook --skill go-agane
-
-# A separate project's local skill directory:
-python3 scripts/install.py --harness opencode --project /absolute/path/to/project
-
-# Verify contents match this checkout:
-python3 scripts/install.py --harness opencode --scope user --verify
-
-# Overwrite only matching named skill destinations:
-python3 scripts/install.py --harness claude --scope user --force
-
-# List available skills:
-python3 scripts/install.py --list
-
-# Validate source skills and test installer:
+# Contributors: validate the source and test the installer
 python3 scripts/validate.py
 python3 -m unittest discover -s tests -v
 ```
 
-This installer performs no network requests and uses only Python's standard library. Review instructions before installing third-party skills, and never run a remote pipe-to-shell installer you have not inspected.
+Review instructions before installing third-party skills. Skills run with the permissions of the agent that loads them.

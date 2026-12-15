@@ -1,0 +1,2 @@
+name: raw-prompt
+description: "Use when the user gives a voicey, chaotic, stream-of-consciousness prompt that contains useful context. Trigger on \"raw prompt\", \"here is the messy version\", \"I rambled but it has the info\"."

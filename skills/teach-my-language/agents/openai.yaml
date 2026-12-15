@@ -1,0 +1,2 @@
+name: teach-my-language
+description: "Use when the user has personal shorthand, nicknames, or custom commands (\"go agane\", \"do the git thing\") that should map to concrete actions. Trigger on \"teach my language\", \"when I say X do Y\", or recurring custom phrases."

@@ -1,0 +1,2 @@
+name: pedal-to-prompt
+description: "Use when the user wants voice/foot-pedal/stream-deck style triggers mapped to agent actions. Trigger on \"pedal\", \"push to talk\", \"hotkey\", \"hands-free\", \"stream deck command\"."

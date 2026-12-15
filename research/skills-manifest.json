@@ -1,0 +1,687 @@
+{
+  "count": 33,
+  "skills": [
+    {
+      "id": "10x-it",
+      "title": "Make it measurably better, not vaguely better",
+      "description": "Use when asked to make a game, website, tool or agent dramatically faster or better.",
+      "sources": [
+        {
+          "skill": "10x-it",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 257,
+          "timestamp": "04:17",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=257s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Ambitious improvement / \"10x it\" moment."
+        }
+      ]
+    },
+    {
+      "id": "do-the-git-thing",
+      "title": "Checkpoint the work before chaos wins",
+      "description": "Use when an agent needs to inspect, commit, branch or prepare a pull request in a repository.",
+      "sources": [
+        {
+          "skill": "do-the-git-thing",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 743,
+          "timestamp": "12:23",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=743s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Version control / \"do the git thing\" moment."
+        }
+      ]
+    },
+    {
+      "id": "dont-swarm-everything",
+      "title": "Know when not to parallelize",
+      "description": "Use when someone wants to throw agents at a task that is small, coupled, or sequential. Trigger on \\\"dont swarm everything\\\", \\\"should we parallelize\\\", \\\"is this worth agents\\\".",
+      "sources": [
+        {
+          "skill": "dont-swarm-everything",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 265,
+          "timestamp": "04:25",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Advice against over-swarming (clip timestamp index provided by user)."
+        }
+      ]
+    },
+    {
+      "id": "environment-check",
+      "title": "Make sure the engine, tools, and build actually work before cooking",
+      "description": "Use before starting a game/dev session to verify the engine, SDKs, build tools, and project open correctly. Trigger on \\\"environment check\\\", \\\"setup unreal\\\", \\\"can we build this\\\", \\\"why won't this open\\\".",
+      "sources": [
+        {
+          "skill": "environment-check",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 775,
+          "timestamp": "12:55",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=775s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Unreal Engine setup chapter."
+        }
+      ]
+    },
+    {
+      "id": "f5-debug-menu",
+      "title": "Give yourself a tuning panel instead of guessing values",
+      "description": "Use when implementing a game developer overlay for live tuning and debugging.",
+      "sources": [
+        {
+          "skill": "f5-debug-menu",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 351,
+          "timestamp": "05:51",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Prompting lesson: build debug/tuning controls."
+        }
+      ]
+    },
+    {
+      "id": "find-the-fun",
+      "title": "Prototype the fun part before the pretty part",
+      "description": "Use when prototyping a game idea to discover whether its core loop is actually fun.",
+      "sources": [
+        {
+          "skill": "find-the-fun",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 666,
+          "timestamp": "11:06",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=666s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Prioritize gameplay/fun over graphics."
+        },
+        {
+          "skill": "find-the-fun",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 153,
+          "timestamp": "02:33",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Prompting lesson: establish core gameplay loop / find the fun."
+        }
+      ]
+    },
+    {
+      "id": "first-prompt",
+      "title": "Turn one messy idea into a playable prototype",
+      "description": "Use when starting from a vague game/app idea and you need a first working prototype fast. Trigger on \\\"first prompt\\\", \\\"make a prototype\\\", \\\"vibe code this\\\", or when the user has an idea but no spec.",
+      "sources": [
+        {
+          "skill": "first-prompt",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 58,
+          "timestamp": "00:58",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=58s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Berman frames xQc's initial one-shot game prompt as the starting point."
+        },
+        {
+          "skill": "first-prompt",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 1773,
+          "timestamp": "29:33",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=1773s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "GOTY segment - early game prompt/prototype in the long stream."
+        }
+      ]
+    },
+    {
+      "id": "five-prototypes",
+      "title": "Make a few cheap versions before marrying one",
+      "description": "Use when the user asks for several quick prototypes before choosing an architecture or feature direction.",
+      "sources": [
+        {
+          "skill": "five-prototypes",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 484,
+          "timestamp": "08:04",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Prompting lesson: try multiple prototypes."
+        }
+      ]
+    },
+    {
+      "id": "game-bible",
+      "title": "Keep the game's facts in one place so the agent stops hallucinating lore",
+      "description": "Use when maintaining continuity of game design, controls, levels and agent decisions across long sessions.",
+      "sources": [
+        {
+          "skill": "game-bible",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 428,
+          "timestamp": "07:08",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Prompting lesson: game bible / persistent project knowledge."
+        }
+      ]
+    },
+    {
+      "id": "gameplay-first",
+      "title": "Make it playable before making it pretty",
+      "description": "Use when a game project is drifting into art/polish before the core loop works. Trigger on \\\"gameplay first\\\", \\\"make it fun before pretty\\\", \\\"prototype mechanics first\\\".",
+      "sources": [
+        {
+          "skill": "gameplay-first",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 177,
+          "timestamp": "02:57",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Gameplay-before-polish advice (clip timestamp index provided by user)."
+        },
+        {
+          "skill": "gameplay-first",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 10464,
+          "timestamp": "02:54:24",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=10464s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Ridge Rush / find-the-fun gameplay-first context."
+        }
+      ]
+    },
+    {
+      "id": "go-agane",
+      "title": "When it fails, do not just retry the same thing harder",
+      "description": "Use when an implementation, tool call or build repeatedly fails and needs a different approach.",
+      "sources": [
+        {
+          "skill": "go-agane",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 15965,
+          "timestamp": "04:26:05",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=15965s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Repeated testing/iteration (\"go agane\") energy in long stream."
+        }
+      ]
+    },
+    {
+      "id": "irl-motion-capture",
+      "title": "Turn real-world movement into animation/game requirements",
+      "description": "Use when the user records themselves or describes physical movement to define animations, hitboxes, or game feel. Trigger on \\\"motion capture\\\", \\\"act it out\\\", \\\"use this video of me\\\", \\\"translate this movement\\\".",
+      "sources": [
+        {
+          "skill": "irl-motion-capture",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 904,
+          "timestamp": "15:04",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=904s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Physical demonstration / IRL motion reference."
+        },
+        {
+          "skill": "irl-motion-capture",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 21294,
+          "timestamp": "05:54:54",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=21294s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Physical motion demonstrations in Sable Ring segment."
+        },
+        {
+          "skill": "irl-motion-capture",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 23874,
+          "timestamp": "06:37:54",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=23874s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "More physical motion demonstrations."
+        }
+      ]
+    },
+    {
+      "id": "is-it-fun",
+      "title": "Playtest the thing and judge the actual experience",
+      "description": "Use when a prototype exists and the real question is whether it feels good to play/use. Trigger on \\\"is it fun\\\", \\\"does this feel good\\\", \\\"playtest this\\\", \\\"is this worth keeping\\\".",
+      "sources": [
+        {
+          "skill": "is-it-fun",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 584,
+          "timestamp": "09:44",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "\"Is it fun?\" evaluation advice (clip timestamp index provided by user)."
+        },
+        {
+          "skill": "is-it-fun",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 28652,
+          "timestamp": "07:57:32",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=28652s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "The Last Drive improvement / fun-focused iteration segment."
+        }
+      ]
+    },
+    {
+      "id": "let-him-cook",
+      "title": "The entry point: pick the right xQc skill and make it real",
+      "description": "Default xQc Stack entry point for substantial coding tasks, games, prototypes, debugging, performance, design or agent workflows. Trigger when the user says \"let him cook\", \"cook this\", \"use xqc-stack\", or explicitly invokes the skill. Select only relevant companion skills, perform the work with available tools, test it and report evidence. Do not trigger for ordinary questions.",
+      "sources": [
+        {
+          "skill": "let-him-cook",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 0,
+          "timestamp": "00:00",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
+          "verification": "chapter-verified",
+          "implementation": "original-extension",
+          "note": "Entry-point skill named after the stream vibe; routes to specific skills. Original extension as an orchestrator."
+        }
+      ]
+    },
+    {
+      "id": "make-it-look-like-this",
+      "title": "Point at a reference and turn it into implementation",
+      "description": "Use when the user provides a screenshot/image/reference and wants the UI or game look to match its vibe/layout. Trigger on \\\"make it look like this\\\", \\\"match this\\\", \\\"use this reference\\\".",
+      "sources": [
+        {
+          "skill": "make-it-look-like-this",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 30,
+          "timestamp": "00:30",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Reference-driven design advice (clip timestamp index provided by user)."
+        }
+      ]
+    },
+    {
+      "id": "mega-cook",
+      "title": "Push past the first draft until the thing actually works",
+      "description": "Use when a user asks an agent to build a feature end-to-end and keep improving until acceptance tests pass.",
+      "sources": [
+        {
+          "skill": "mega-cook",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 131,
+          "timestamp": "02:11",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Maps to the \"mega cook\" / push-it-further moment."
+        }
+      ]
+    },
+    {
+      "id": "narration-andy",
+      "title": "Add or improve game narration and voice lines",
+      "description": "Use when the game needs narrator/commentary lines, voiceover text, or reactive narration triggers. Trigger on \\\"narration\\\", \\\"voice lines\\\", \\\"commentary\\\", \\\"narrator reacts\\\".",
+      "sources": [
+        {
+          "skill": "narration-andy",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 29434,
+          "timestamp": "08:10:34",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=29434s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Game narration segment near end of stream."
+        }
+      ]
+    },
+    {
+      "id": "never-again",
+      "title": "Turn a repeated screwup into a rule",
+      "description": "Use after repeated user feedback or recurring bugs to capture stable guardrails for future agent sessions.",
+      "sources": [
+        {
+          "skill": "never-again",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 538,
+          "timestamp": "08:58",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Prompting lesson: turn recurring corrections into reusable rules."
+        }
+      ]
+    },
+    {
+      "id": "pedal-to-prompt",
+      "title": "Map hands-free inputs to safe prompt/command actions",
+      "description": "Use when the user wants voice/foot-pedal/stream-deck style triggers mapped to agent actions. Trigger on \\\"pedal\\\", \\\"push to talk\\\", \\\"hotkey\\\", \\\"hands-free\\\", \\\"stream deck command\\\".",
+      "sources": [
+        {
+          "skill": "pedal-to-prompt",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 0,
+          "timestamp": "00:00",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=0s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Foot pedal setup chapter in the 8-hour stream."
+        }
+      ]
+    },
+    {
+      "id": "persistent-mode",
+      "title": "Keep iterating against the same target until it lands",
+      "description": "Use when a task needs repeated attempts against a fixed definition of done. Trigger on \\\"keep going\\\", \\\"persistent mode\\\", \\\"don't stop until\\\", \\\"iterate until it matches\\\".",
+      "sources": [
+        {
+          "skill": "persistent-mode",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 60,
+          "timestamp": "01:00",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Persistent iteration advice (clip timestamp index provided by user)."
+        }
+      ]
+    },
+    {
+      "id": "play-your-game",
+      "title": "Actually launch the game and play the damn thing",
+      "description": "Use when a coding agent needs to launch and play a game to verify game mechanics.",
+      "sources": [
+        {
+          "skill": "play-your-game",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 289,
+          "timestamp": "04:49",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=289s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Make the agent actually play/test the game."
+        }
+      ]
+    },
+    {
+      "id": "rage-translator",
+      "title": "Turn a feral rant into an executable spec",
+      "description": "Use when a messy, emotional, slang-heavy or voice-transcribed prompt needs conversion into actionable specifications.",
+      "sources": [
+        {
+          "skill": "rage-translator",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 810,
+          "timestamp": "13:30",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=810s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Translating chaotic requests into actionable instructions."
+        }
+      ]
+    },
+    {
+      "id": "raw-prompt",
+      "title": "Preserve the raw messy prompt, then structure it",
+      "description": "Use when the user gives a voicey, chaotic, stream-of-consciousness prompt that contains useful context. Trigger on \\\"raw prompt\\\", \\\"here is the messy version\\\", \\\"I rambled but it has the info\\\".",
+      "sources": [
+        {
+          "skill": "raw-prompt",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 295,
+          "timestamp": "04:55",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Raw prompt/context preservation advice (clip timestamp index provided by user)."
+        }
+      ]
+    },
+    {
+      "id": "scratch-that",
+      "title": "Handle mid-prompt corrections without losing the good work",
+      "description": "Use when the user changes their mind mid-task, says \\\"scratch that\\\", \\\"undo that part\\\", \\\"actually no\\\", or retracts a requirement while other work should continue.",
+      "sources": [
+        {
+          "skill": "scratch-that",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 217,
+          "timestamp": "03:37",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=217s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Mid-prompt correction / \"scratch that\" moment."
+        }
+      ]
+    },
+    {
+      "id": "style-andy",
+      "title": "Pick an achievable art/style direction and stick to it",
+      "description": "Use when the project needs a coherent visual style that fits scope, tools, and skills. Trigger on \\\"style andy\\\", \\\"pick a style\\\", \\\"art direction\\\", \\\"what style should we use\\\".",
+      "sources": [
+        {
+          "skill": "style-andy",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 86,
+          "timestamp": "01:26",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Style/achievable art direction advice (clip timestamp index provided by user)."
+        }
+      ]
+    },
+    {
+      "id": "swarm",
+      "title": "Split work across parallel agents without chaos",
+      "description": "Use when a task has independent workstreams that can be delegated to multiple coding agents in parallel. Trigger on \\\"swarm\\\", \\\"use agents\\\", \\\"parallelize this\\\", or when file ownership is separable.",
+      "sources": [
+        {
+          "skill": "swarm",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 131,
+          "timestamp": "02:11",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Swarm/coding-agent parallelism moment."
+        },
+        {
+          "skill": "swarm",
+          "source_id": "xqc-8hr",
+          "video_id": "9Ua34HrWjXc",
+          "timestamp_seconds": 23137,
+          "timestamp": "06:25:37",
+          "url": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=23137s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Multiple game iterations / parallel work context in long stream."
+        }
+      ]
+    },
+    {
+      "id": "swarm-it",
+      "title": "Parallelize safely (backward-compat alias for swarm)",
+      "description": "Use when a task contains independent workstreams that can be delegated to multiple coding agents.",
+      "sources": [
+        {
+          "skill": "swarm-it",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 131,
+          "timestamp": "02:11",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=131s",
+          "verification": "chapter-verified",
+          "implementation": "original-extension",
+          "note": "Backward-compat alias for swarm; same parallel-agent concept."
+        }
+      ]
+    },
+    {
+      "id": "teach-me-the-words",
+      "title": "Learn the domain vocabulary before prompting deep",
+      "description": "Use when the user is working in an unfamiliar domain (game dev, Unreal, shaders) and needs the right terms to prompt effectively. Trigger on \\\"teach me the words\\\", \\\"what is this called\\\", \\\"explain the terms\\\".",
+      "sources": [
+        {
+          "skill": "teach-me-the-words",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 209,
+          "timestamp": "03:29",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Learn the vocabulary advice (clip timestamp index provided by user)."
+        }
+      ]
+    },
+    {
+      "id": "teach-my-language",
+      "title": "Teach the agent your custom commands and vocabulary",
+      "description": "Use when the user has personal shorthand, nicknames, or custom commands (\\\"go agane\\\", \\\"do the git thing\\\") that should map to concrete actions. Trigger on \\\"teach my language\\\", \\\"when I say X do Y\\\", or recurring custom phrases.",
+      "sources": [
+        {
+          "skill": "teach-my-language",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 485,
+          "timestamp": "08:05",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=485s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Teaching agents custom language/commands."
+        },
+        {
+          "skill": "teach-my-language",
+          "source_id": "tan-thariq-clip",
+          "video_id": "alexmichael-2132289701050532012",
+          "timestamp_seconds": 209,
+          "timestamp": "03:29",
+          "url": "https://x.com/alexmichael/status/2132289701050532012",
+          "verification": "secondary-source",
+          "implementation": "original",
+          "note": "Teach-me-the-words / vocabulary advice in the prompting lesson clip (timestamp per clip index provided by user)."
+        }
+      ]
+    },
+    {
+      "id": "token-andy",
+      "title": "Control swarm size and token burn",
+      "description": "Use when agents are spawning too many workers, burning tokens, or running expensive parallel work without budget. Trigger on \\\"token andy\\\", \\\"too many agents\\\", \\\"cap the swarm\\\", \\\"this is burning tokens\\\".",
+      "sources": [
+        {
+          "skill": "token-andy",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 549,
+          "timestamp": "09:09",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=549s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Token/resource control around swarm usage."
+        }
+      ]
+    },
+    {
+      "id": "watch-me-do-it",
+      "title": "Show the move; make the agent understand the move",
+      "description": "Use when a user provides a gameplay clip or recording and asks an agent to replicate movements or interactions.",
+      "sources": [
+        {
+          "skill": "watch-me-do-it",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 904,
+          "timestamp": "15:04",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=904s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Demonstrating movement/behavior for the agent to replicate."
+        }
+      ]
+    },
+    {
+      "id": "wrong-agent-andy",
+      "title": "Check you are yelling at the right agent/repo/branch",
+      "description": "Use when commands seem to target the wrong project, branch, machine, tool or coding agent.",
+      "sources": [
+        {
+          "skill": "wrong-agent-andy",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 409,
+          "timestamp": "06:49",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=409s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Wrong agent/environment confusion moment."
+        }
+      ]
+    },
+    {
+      "id": "zerg-mode",
+      "title": "Bounded large-scale agent orchestration",
+      "description": "Use when a large backlog can be split into many small independent tasks and the user explicitly wants aggressive parallelism. Trigger on \\\"zerg mode\\\", \\\"max swarm\\\", \\\"spawn many agents\\\", \\\"go wide\\\".",
+      "sources": [
+        {
+          "skill": "zerg-mode",
+          "source_id": "berman-breakdown",
+          "video_id": "I_DQY3v5Hfo",
+          "timestamp_seconds": 628,
+          "timestamp": "10:28",
+          "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=628s",
+          "verification": "chapter-verified",
+          "implementation": "original",
+          "note": "Large-scale swarm/\"zerg\" orchestration moment."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+name: swarm
+description: "Use when a task has independent workstreams that can be delegated to multiple coding agents in parallel. Trigger on \"swarm\", \"use agents\", \"parallelize this\", or when file ownership is separable."

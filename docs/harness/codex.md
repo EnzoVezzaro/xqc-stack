@@ -1,22 +1,15 @@
 # Codex installation and usage
 
-Codex recognizes `SKILL.md` folders at `~/.agents/skills` for user scope and `.agents/skills` for repository scope.
-
-## Install for every repository
+## Install
 
 ```bash
-git clone https://github.com/EnzoVezzaro/xqc-stack.git
-cd xqc-stack
-python3 scripts/install.py --harness codex --scope user
-python3 scripts/install.py --harness codex --scope user --verify
+codex plugin marketplace add EnzoVezzaro/xqc-stack
+codex plugin add xqc-stack@xqc-stack
 ```
 
-## Install for just one project
+Restart Codex if the skills don't appear. Check the install with `codex plugin list`.
 
-```bash
-python3 scripts/install.py --harness codex --project /absolute/path/to/your/project
-python3 scripts/install.py --harness codex --project /absolute/path/to/your/project --verify
-```
+## Use
 
 Start Codex in your target project. Type `$` in the composer and select `let-him-cook`, or write:
 
@@ -30,4 +23,4 @@ Some Codex experiences also expose `/skills` to browse installed skills. Natural
 
 ## Troubleshooting
 
-If missing, verify `~/.agents/skills/let-him-cook/SKILL.md` or `<project>/.agents/skills/let-him-cook/SKILL.md`. Restart the Codex session. Avoid installing the same skill in multiple scopes unless you intentionally want a higher-priority override. Skill content does not grant GitHub, browser or filesystem permissions.
+If a skill is missing, check `codex plugin list`, then restart the session. Skill content does not grant GitHub, browser or filesystem permissions.

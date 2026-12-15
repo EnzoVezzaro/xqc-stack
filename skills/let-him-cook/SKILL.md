@@ -3,9 +3,21 @@ name: let-him-cook
 description: Default xQc Stack entry point for substantial coding tasks, games, prototypes, debugging, performance, design or agent workflows. Trigger when the user says "let him cook", "cook this", "use xqc-stack", or explicitly invokes the skill. Select only relevant companion skills, perform the work with available tools, test it and report evidence. Do not trigger for ordinary questions.
 ---
 
-# Let Him Cook 🔥
+# The entry point: pick the right xQc skill and make it real
 
 This is the **one entry point**. Take the user's objective from request to verifiable result. The humor belongs in headings, not in fabricated claims.
+
+## Origin story
+
+The big green button. One entry point that routes to the right xQc skill instead of making you memorize the whole menu.
+
+## Original terminology
+
+- "let him cook", "cook this"
+
+## Expected behavior
+
+Classifies the request, picks relevant skills, executes with evidence, reports what was/wasn't verified.
 
 ## 1. Spawn check
 
@@ -41,3 +53,27 @@ Report: **Shipped** (files/behavior), **Proof** (commands run and outcomes), **N
 - "Let him cook: build a playable platformer with a restart loop and smoke tests."
 - "Use let-him-cook to investigate this FPS regression and prove the fix."
 - "Cook this UI to match the supplied reference, then show me screenshots."
+
+## Required inputs
+
+- User objective
+- Constraints/definition of done
+
+## Deliverables
+
+- Routed plan + executed work
+- Evidence report
+
+## Failure handling
+
+- If required tools/context are missing, say exactly what is missing and stop at the last verified step.
+- If the request is unsafe/destructive, require confirmation before risky actions.
+
+## Verification
+
+- Selected skills match task.
+- Final report separates done vs not tested.
+
+## Source
+
+- [00:00](https://www.youtube.com/watch?v=I_DQY3v5Hfo) — Matthew Berman breakdown of the xQc coding/agent workflow that inspired this stack (`chapter-verified`, berman-breakdown)
