@@ -165,9 +165,9 @@ python3 -m http.server 8080 --directory docs
 
 Yo xQc, if you're reading this, I had way too much fun watching your streams and building this thing. 😂
 
-If you ever want your own custom AI coding stack, hit me up at [@EnzoVezzaro](https://github.com/EnzoVezzaro). I'd be happy to send it your way.
+If you ever want your own custom AI coding stack, hit me up at [@EnzoVezzaro](https://github.com/EnzoVezzaro). I'd be happy to send it your way. No strings attached. 
 
-No strings attached. Just a developer, and fan, who had way too much fun, and wants to see how far we can take this madness.
+I'm just a developer, and fan, who had way too much fun and wants to see how far we can take this madness.
 
 Let's cook 🔥
 
