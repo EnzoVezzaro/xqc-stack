@@ -1,0 +1,4 @@
+interface:
+  display_name: "Environment and harness sanity check"
+  short_description: "Use when commands seem to target the wrong project, branch, machine, tool or coding agent."
+  brand_color: "#B9FF22"

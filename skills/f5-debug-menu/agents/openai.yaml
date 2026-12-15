@@ -1,0 +1,4 @@
+interface:
+  display_name: "In-game live tuning overlay"
+  short_description: "Use when implementing a game developer overlay for live tuning and debugging."
+  brand_color: "#B9FF22"

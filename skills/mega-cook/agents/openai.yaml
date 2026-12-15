@@ -1,0 +1,4 @@
+interface:
+  display_name: "Iterative implementation loop"
+  short_description: "Use when a user asks an agent to build a feature end-to-end and keep improving until acceptance tests pass."
+  brand_color: "#B9FF22"

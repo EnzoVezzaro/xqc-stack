@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover from failed attempts"
+  short_description: "Use when an implementation, tool call or build repeatedly fails and needs a different approach."
+  brand_color: "#B9FF22"

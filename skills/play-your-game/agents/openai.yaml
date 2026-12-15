@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real gameplay smoke testing"
+  short_description: "Use when a coding agent needs to launch and play a game to verify game mechanics."
+  brand_color: "#B9FF22"

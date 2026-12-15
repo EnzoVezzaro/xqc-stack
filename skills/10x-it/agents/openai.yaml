@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measured optimization instead of vibes"
+  short_description: "Use when asked to make a game, website, tool or agent dramatically faster or better."
+  brand_color: "#B9FF22"

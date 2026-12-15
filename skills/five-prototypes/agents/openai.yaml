@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare multiple viable implementations"
+  short_description: "Use when the user asks for several quick prototypes before choosing an architecture or feature direction."
+  brand_color: "#B9FF22"

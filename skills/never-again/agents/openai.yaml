@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turn corrections into durable rules"
+  short_description: "Use after repeated user feedback or recurring bugs to capture stable guardrails for future agent sessions."
+  brand_color: "#B9FF22"

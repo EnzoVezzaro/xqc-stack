@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turn chaotic requests into engineering plans"
+  short_description: "Use when a messy, emotional, slang-heavy or voice-transcribed prompt needs conversion into actionable specifications."
+  brand_color: "#B9FF22"

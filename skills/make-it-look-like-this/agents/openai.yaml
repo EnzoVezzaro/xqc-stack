@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual-reference implementation"
+  short_description: "Use when translating a screenshot, design reference or visual inspiration into working frontend code."
+  brand_color: "#B9FF22"

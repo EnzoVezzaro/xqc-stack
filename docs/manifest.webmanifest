@@ -1,0 +1,8 @@
+{
+  "name": "xQc Stack",
+  "short_name": "xQc Stack",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100a1c",
+  "theme_color": "#b9ff22"
+}

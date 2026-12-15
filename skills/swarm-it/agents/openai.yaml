@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parallel implementation without chaos"
+  short_description: "Use when a task contains independent workstreams that can be delegated to multiple coding agents."
+  brand_color: "#B9FF22"

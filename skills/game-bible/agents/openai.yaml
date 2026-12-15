@@ -1,0 +1,4 @@
+interface:
+  display_name: "Persistent game design memory"
+  short_description: "Use when maintaining continuity of game design, controls, levels and agent decisions across long sessions."
+  brand_color: "#B9FF22"

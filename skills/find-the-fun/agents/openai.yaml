@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rapid game mechanic discovery"
+  short_description: "Use when prototyping a game idea to discover whether its core loop is actually fun."
+  brand_color: "#B9FF22"

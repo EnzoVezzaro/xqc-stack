@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gameplay video into specification"
+  short_description: "Use when a user provides a gameplay clip or recording and asks an agent to replicate movements or interactions."
+  brand_color: "#B9FF22"

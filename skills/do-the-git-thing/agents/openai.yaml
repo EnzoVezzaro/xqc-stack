@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe Git workflow"
+  short_description: "Use when an agent needs to inspect, commit, branch or prepare a pull request in a repository."
+  brand_color: "#B9FF22"
