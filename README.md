@@ -156,10 +156,12 @@ python3 -m http.server 8080 --directory docs
 
 ## Credits
 
-- [Matthew Berman](https://www.youtube.com/@matthew_berman) for the breakdown that kicked this off. @mberman84
-- [xQc](https://www.twitch.tv/xqc) / xQc Gaming for the chaotic source material.
-- [Lauren Tan](https://x.com/sugarhigh) @poteto and [Thariq](https://x.com/trq212) @thariqs for the prompting/game-dev lesson referenced in the clip index.
-- Built by [@EnzoVezzaro](https://github.com/EnzoVezzaro) and contributors.
+- [Matthew Berman](https://www.youtube.com/@matthew_berman) ([@mberman84](https://github.com/mberman84)) for the video that kicked this whole thing off.
+- [xQc](https://www.twitch.tv/xqc) and xQc Gaming for the absolute chaos and inspiration.
+- [Lauren Tan](https://x.com/sugarhigh) ([@poteto](https://github.com/poteto)) and [Thariq](https://x.com/trq212) ([@thariqs](https://github.com/thariqs)) for sharing genuinely useful AI prompting and game development techniques.
+- Built for fun by [@EnzoVezzaro](https://github.com/EnzoVezzaro) and contributors.
+
+Let him cook. 🔥
 
 ## License
 
